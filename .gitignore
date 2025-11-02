@@ -1,0 +1,7 @@
+# Игнорировать исполняемые файлы
+*.out
+*.o
+*.exe
+shared_memory_sem
+shared_memory_alt
+
