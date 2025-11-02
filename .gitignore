@@ -1,7 +1,16 @@
-# Игнорировать исполняемые файлы
+# Игнорировать исполняемые файлы и временные каталоги
 *.out
 *.o
 *.exe
-shared_memory_sem
+*.swp
+*.log
 shared_memory_alt
+shared_memory_sem
+client
+server
+read_cntr_shm
+write_cntr_shm
+write_cntr_with_sem
+.vscode/
+
 
